@@ -10,8 +10,6 @@ Start Here.md
 .obsidian/workspace*.json
 .trash/
 .smart-env/
-# Copilot chat logs and skills (share later if wanted)
-copilot/
 # Excel lock files
 ~$*
 # Syncthing marker
