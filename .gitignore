@@ -1,0 +1,18 @@
+.obsidian
+.copilot
+.claude
+.pandoc
+Start Here.md
+
+# Secrets and per-device state (also covered by .obsidian above)
+.obsidian/plugins/copilot/data.json
+.obsidian/plugins/copilot/data-*.json
+.obsidian/workspace*.json
+.trash/
+.smart-env/
+# Copilot chat logs and skills (share later if wanted)
+copilot/
+# Excel lock files
+~$*
+# Syncthing marker
+.stfolder/
