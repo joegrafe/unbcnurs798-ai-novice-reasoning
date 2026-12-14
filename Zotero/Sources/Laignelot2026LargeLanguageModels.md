@@ -37,6 +37,9 @@ Laignelot, F., Martin, G., Ossman, M., Pingeon, O., Boubaker, A., Picovschi, E.,
 > 3.4.1. Screening titles and abstracts  From the 78 distinct assessments of the performance of LLMs in screening titles and abstracts, 69 provided PPA and NPA measures (Fig 2). The overall median PPA was 0.92 (IQR 0.69—0.98) and median NPA was 0.89 (0.72—0.95) (Table 3, Fig 3). Late-generation LLMs had higher NPA than early-generation models (0.91[0.85—0.96] vs 0.58 [0.40—0.87]), while PPA was similar between generations. ([p. 8](zotero://open-pdf/library/items/HGW5TUCC?page=8&annotation=6RTIE2B9))
 
 
+> higher PPA observed for web-based interfaces than APIs ([p. 8](zotero://open-pdf/library/items/HGW5TUCC?page=8&annotation=URC2927B))
+
+
 > In five head-to-head comparisons, late-generation LLMs consistently had higher PPA and NPA than earlygeneration models ([p. 8](zotero://open-pdf/library/items/HGW5TUCC?page=8&annotation=T73H6J5R))
 
 
