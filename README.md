@@ -6,7 +6,7 @@
 2. [Introduction](02%20Introduction/Introduction.md)
 3. [Background](03%20Background/Background.md)
 4. [Methods](04%20Methods/Methods.md)
-5. [Results](05%20Results/Results.md)
+5. [Findings](Findings.md)
 6. [Discussion](06%20Discussion/Discussion.md)
 7. [Conclusion](07%20Conclusion/Conclusion.md)
 ## Map of the project
