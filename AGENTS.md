@@ -10,10 +10,12 @@ Claude/Copilot does not:
 
 Claude/Copilot may, only when Joe asks:
 
+- Advise on how to keep this project consistent with the syllabus AI requirements.
+- Write the README file and keep it up to date.
 - Keep dates, wikilinks, and logs up to date.
-- Complete technical tasks and troubleshooting such as obsidian, plugins, zotero, or github integrations
+- Complete technical tasks and troubleshooting with obsidian, plugins, zotero, or github.
 - Explain a method, an appraisal tool or a concept, the way a textbook would.
-- Check arithmetic and consistency in work Joe has already done (PRISMA counts, reference list against Zotero).
+- Check arithmetic, statistics and consistency in work Joe has already done (PRISMA counts, reference list against Zotero).
 - Organize Obsidian folders and files. 
 - Organize Zotero collections and files.
 
