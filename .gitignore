@@ -3,6 +3,7 @@
 .claude/*
 .pandoc/*
 .opencode/*
+.github/*
 Start Here.md
 
 # Secrets and per-device state (also covered by .obsidian above)
