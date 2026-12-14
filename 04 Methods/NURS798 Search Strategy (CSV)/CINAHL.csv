@@ -1,0 +1,29 @@
+#,CINAHL Search,Note,Results (2026-11-19)
+1,"(MH ""Physicians+"") OR (MH ""Physician Assistants+"")",,156422
+2,"XB (physician* OR doctor OR doctors OR clinician* OR ""general practitioner*"" OR GP OR GPs OR ""family physician*"" OR ""primary care provider*"" OR ""physician assistant*"" OR ""physician associate*"")",,404547
+3,S1 OR S2,Non-Nurse Practitioner Clinicians,495213
+4,"(MH ""Nurse Practitioners+"") OR (MH ""Advanced Practice Nurses+"")",,28299
+5,"XB (""nurse practitioner*"" OR ""advanced practice nurs*"" OR ""advanced practice registered nurse*"" OR APRN* OR ""advanced practice provider*"")",,25753
+6,(S4) OR (S5),Nurse Practitioners,41385
+7,"(MH ""Interns and Residents"") OR (MH ""Internship and Residency+"") OR (MH ""New Graduates"") OR (MH ""Students, Nurse Practitioner"") OR (MH ""Transitional Programs"")",,41751
+8,"XB (novice* OR ""new graduate*"" OR ""newly graduated"" OR ""newly qualified"" OR ""newly licensed"" OR ""recent graduate*"" OR ""recently graduated"" OR ""new to practice"" OR ""early career"" OR ""first year of practice"" OR inexperienced OR ""less experienced"" OR ""career stage*"" OR residency OR PGY* OR ""postgraduate year*"" OR ""resident physician*"" OR ""medical resident*"" OR registrar* OR trainee* OR intern OR interns OR internship* OR ""junior doctor*"" OR ""junior physician*"" OR ""junior clinician*"" OR ""nurse practitioner student*"" OR ""NP student*"" OR ""physician assistant student*"" OR ""nurse practitioner residen*"" OR ""nurse practitioner fellow*"" OR ""postgraduate nurse practitioner*"")",,64533
+9,XB (transition* N3 practice) OR XB (resident* N3 (medicine OR medical OR family OR primary OR physician* OR PGY* OR program* OR training)) OR AB (attending* N5 resident*) OR XB (practitioner* N2 student*),,22501
+10,(S7) OR (S8) OR (S9),Novices,99083
+11,"(MH ""Artificial Intelligence+"") OR (MH ""Machine Learning+"") OR (MH ""Natural Language Processing+"") OR (MH ""Chatbot"")",,64250
+12,"XB (""artificial intelligence"" OR ""generative AI"" OR GenAI OR ""large language model*"" OR LLM OR LLMs OR ""machine learning"" OR ""deep learning"" OR ""natural language processing"" OR chatbot* OR ""chat bot*"" OR ""conversational agent*"" OR ChatGPT OR GPT* OR Anthropic OR Claude OR Gemini OR Copilot OR OpenEvidence OR ""Heidi Health"" OR ""AI scribe*"" OR ""ambient scribe*"" OR ""digital scribe*"" OR ""ambient AI"" OR ""ambient listening"")",,65369
+13,(TI AI) OR (AB (AI N2 (assist* OR based OR enabled OR driven OR generated OR powered OR tool* OR model* OR system* OR scribe* OR support* OR chatbot*))),,32327
+14,(S11) OR (S12) OR (S13),AI,103598
+15,"(MH ""Primary Health Care+"") OR (MH ""Family Practice+"") OR (MH ""Physicians, Family"") OR (MH ""Ambulatory Care+"") OR (MH ""Primary Care Nurse Practitioners"") OR (MH ""Family Nurse Practitioners"")",,138483
+16,"XB (""primary care"" OR ""primary health care"" OR ""primary healthcare"" OR ""family medicine"" OR ""family practice"" OR ""family nurse practitioner*"" OR ""general practice"" OR ""general practitioner*"" OR ""family physician*"" OR ""ambulatory care"" OR outpatient* OR ""community health cent*"" OR ""walk-in clinic*"")",,232278
+17,(S15) OR (S16),Primary Care,286391
+18,"(MH ""Clinical Reasoning"") OR (MH ""Diagnostic Reasoning"") OR (MH ""Decision Making, Clinical+"") OR (MH ""Critical Thinking"")",,58572
+19,"XB (""clinical reasoning"" OR ""diagnostic reasoning"" OR ""clinical judg*"" OR ""clinical decision*"" OR ""differential diagnos*"" OR ""diagnostic accuracy"" OR ""cognitive load"" OR ""cognitive workload"" OR ""mental workload"" OR ""cognitive offloading"" OR deskill* OR ""never-skill*"" OR ""never skill*"" OR ""automation bias"" OR overreliance OR ""over-reliance"" OR ""critical thinking"" OR ""skill acquisition"")",,89649
+20,(S18) OR (S19),Clinical Reasoning,134776
+21,(S3 OR S6) AND S14,Preliminary: AI use by clinicians,9110
+22,"S21, Search Options: English Language; 01/01/2018 - 01/31/2027","Preliminary: AI use by clinicians, limited",8088
+23,(S22) AND (S6),"Preliminary: AI use by NPs, any experience",132
+24,(S23) AND (S10),Preliminary: AI use by novice NPs,25
+25,(S22) AND (S17),Preliminary: AI use by clinicians in primary care,520
+26,(S25) AND (S24),Preliminary: AI use by novice NPs in primary care,5
+27,(S26) AND (S20),Gap: AI use by novice NPs and clinical reasoning in primary care ,2
+28,(S22) AND (S20) AND (S10),MAIN SEARCH: AI use by novice clinicians and clinical reasoning,90
