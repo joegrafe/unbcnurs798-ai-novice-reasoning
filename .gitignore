@@ -1,8 +1,8 @@
-.obsidian
-.copilot
-.claude
-.pandoc
-.opencode
+.obsidian/*
+.copilot/*
+.claude/*
+.pandoc/*
+.opencode/*
 Start Here.md
 
 # Secrets and per-device state (also covered by .obsidian above)
