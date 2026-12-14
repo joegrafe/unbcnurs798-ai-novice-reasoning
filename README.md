@@ -49,7 +49,7 @@ NURS798/                           ← the whole project
 _Last updated: 2026-12-13_
 ## Miscellaneous
 
-1. [AGENTS](AGENTS.md): The source of truth for AI agents interacting with this repository.
+1. [AGENTS](AGENTS.md): The source of truth for AI agents interacting with this project.
 2. [AI-use record](copilot/copilot-conversations/): Saved logs of every Copilot/Claude chat in this vault, kept as a record of how AI was (and was not) used.
 3. [Zotero sources](Zotero/Sources/): One note per reference, imported from Zotero with its citation details and abstract (e.g. [Ke2026AIinducedNeverskillingMedical](Zotero/Sources/Ke2026AIinducedNeverskillingMedical.md)).
 4. [Literature Notes](Literature%20Notes/): Joe's own reading notes on included studies.

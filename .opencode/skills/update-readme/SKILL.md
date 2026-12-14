@@ -7,7 +7,7 @@ metadata:
 
 # Update the README
 
-Brings `README.md` in line with what is actually in the vault, for readers who have never used Obsidian, Git or Zotero (for example Joe's faculty supervisor, Dr. Waters).
+Brings `README.md` in line with what is actually in the vault, for readers who have never used Obsidian or Git (for example Joe's faculty supervisor, Dr. Waters).
 
 ## Hard limits
 
@@ -118,8 +118,8 @@ Use this order. Keep Joe's title and other text, and replace only the parts this
 
 1. `# <Joe's title>` (unchanged)
 2. One plain sentence saying what this is: the working files for Joe's NURS 798 integrative review, kept in Obsidian (a note-taking app).
-3. `## Map of the project`: the tree from step 5, then the line `_Last updated: YYYY-MM-DD_` with today's date.
-4. `## Table of contents`: numbered links to each paper section in the form `[Abstract](01%20Abstract/Abstract.md)`, one for every numbered folder that exists.
+3. `## Table of contents`: numbered links to each paper section in the form `[Abstract](01%20Abstract/Abstract.md)`, one for every numbered folder that exists.
+4. `## Map of the project`: the tree from step 5, then the line `_Last updated: YYYY-MM-DD_` with today's date.
 5. `## Miscellaneous`: keep Joe's entries (step 1). Add an entry for any new top-level item using the label style above, and remove entries whose item no longer exists.
 
 **Links must work on GitHub as well as in Obsidian:**
