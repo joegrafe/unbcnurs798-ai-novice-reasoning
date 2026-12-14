@@ -30,7 +30,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- ':(glob)**/* (CSV)/*.csv'
+          # Stage only the CSV copies (new, changed or removed), nothing else.
+          git add -A
+          git diff --cached --name-only -z | grep -zv ' (CSV)/[^/]*\.csv$' | xargs -0 -r git reset -q --
           if git diff --cached --quiet; then echo "No CSV changes"; exit 0; fi
           git commit -m "CSV copies of Excel workbooks"
           for i in 1 2 3; do
