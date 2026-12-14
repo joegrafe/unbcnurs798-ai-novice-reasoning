@@ -1,0 +1,31 @@
+#,Medline (Ovid) Search,Note,Results (2026-11-19)
+1,exp Physicians/ or Physician Assistants/ or General Practitioners/,,207062
+2,"(physician* or doctor or doctors or clinician* or general practitioner* or GP or GPs or family physician* or primary care provider* or physician assistant* or physician associate*).ti,ab,kf.",,1164491
+3,1 or 2,Non-Nurse Practitioner Clinicians,1250354
+4,exp Nurse Practitioners/ or Advanced Practice Nursing/,,22616
+5,"(nurse practitioner* or advanced practice nurs* or advanced practice registered nurse* or APRN* or advanced practice provider* or family nurse practitioner*).ti,ab,kf.",,23888
+6,4 or 5,Nurse Practitioners,35107
+7,"Internship and Residency/ or Education, Medical, Graduate/",,91906
+8,"(novice* or new graduate* or newly graduated or newly qualified or newly licensed or recent graduate* or recently graduated or new to practice or early career or first year of practice or inexperienced or less experienced or career stage* or residency or PGY* or postgraduate year* or resident physician* or medical resident* or registrar* or trainee* or intern or interns or internship* or junior doctor* or junior physician* or junior clinician* or nurse practitioner student* or NP student* or physician assistant student* or nurse practitioner residen* or nurse practitioner fellow* or postgraduate nurse practitioner*).ti,ab,kf.",,155577
+9,"((transition* adj3 practice) or (resident* adj3 (medicine or medical or family or primary or physician* or PGY* or program* or training)) or (attending* adj5 resident*) or ((nurse practitioner* or physician assistant* or practitioner*) adj2 student*)).ti,ab,kf.",,46541
+10,7 or 8 or 9,Novices,221279
+11,exp Artificial Intelligence/,,311744
+12,"(artificial intelligence or generative AI or GenAI or large language model* or LLM or LLMs or machine learning or deep learning or natural language processing or chatbot* or chat bot* or conversational agent* or ChatGPT or GPT* or Claude or Gemini or Copilot or OpenEvidence or Heidi Health or AI scribe* or ambient scribe* or digital scribe* or ambient AI or ambient listening).ti,ab,kf.",,435007
+13,"AI.ti,kf. or (AI adj2 (assist* or based or enabled or driven or generated or powered or tool* or model* or system* or scribe* or support* or chatbot*)).ab.",,78925
+14,11 or 12 or 13,AI,580428
+15,"exp Primary Health Care/ or exp General Practice/ or Physicians, Primary Care/ or Ambulatory Care/ or Community Health Centers/ or Family Nurse Practitioners/",,344954
+16,"(primary care or primary health care or primary healthcare or family medicine or family practice or family nurse practitioner or general practice or general practitioner* or family physician* or ambulatory care or outpatient* or community health cent* or walk-in clinic*).ti,ab,kf.",,575750
+17,15 or 16,Primary Care,749585
+18,exp Clinical Reasoning/ or Clinical Decision-Making/ or Diagnostic Errors/,,64118
+19,"(clinical reasoning or diagnostic reasoning or clinical judg* or clinical decision* or differential diagnos* or diagnostic accuracy or cognitive load or cognitive workload or mental workload or cognitive offloading or deskill* or never-skill* or never skill* or automation bias or overreliance or over-reliance or critical thinking or skill acquisition).ti,ab,kf.",,397432
+20,18 or 19,Clinical Reasoning,451538
+21,(3 or 6) and 14,Preliminary: AI use by clinicians,39884
+22,"limit 21 to (english language and yr=""2018 -Current"" and english)","Preliminary: AI use by clinicians, limited",35260
+23,22 and 6,"Preliminary: AI use by NPs, any experience",193
+24,23 and 10,Preliminary: AI use by novice NPs,30
+25,22 and 17,Preliminary: AI use by clinicians in primary care,2273
+26,25 and 24,Preliminary: AI use by novice NPs in primary care,2
+27,26 and 20,Gap: AI use by novice NPs and clinical reasoning in primary care ,1
+28,22 and 20 and 10,MAIN SEARCH: AI use by novice clinicians and clinical reasoning,482
+29,limit 28 to abstracts,Feasibility: Abstracts,481
+30,limit 29 to full text,Feasibility: Full Text,34
