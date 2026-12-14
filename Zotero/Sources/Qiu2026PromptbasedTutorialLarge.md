@@ -64,6 +64,12 @@ Abstract
 
 ## Annotations
 
+> The inclusion and exclusion criteria were documented in a PDF file and uploaded into a new ChatGPT project folder (see Supplementary Table S1 for the full list of inclusion and exclusion criteria). We used PDF format for reliable ingestion, as prior attempts to upload Excel spreadsheets frequently resulted in recognition errors or misaligned formatting within the agent interface. ([p. 2](zotero://open-pdf/library/items/UIK6KNRR?page=2&annotation=JDCUEEGT))
+
+
+> To ensure the agent could both process documents completely and accurately apply the screening criteria, we implemented two preparatory safeguards before initiating the workflow. First, to manage token limitations, we restricted each batch to 5–6 uploaded files per session. Token limitations refer to the maximum amount of text, measured in tokens (units of words or word parts), that the agent can process in a single session. When this limit is exceeded, earlier input may be truncated or disregarded. After each batch, we refreshed the session in a new ChatGPT window, resetting the token count so that subsequent files could be processed without loss of information. Second, to confirm that the agent had correctly interpreted the eligibility criteria, we initiated the training process with a comprehension check. This step served as a quality control measure to assess the agent’s initial understanding of the uploaded criteria. ([p. 2](zotero://open-pdf/library/items/UIK6KNRR?page=2&annotation=R7WV4XL8))
+
+
 > You will be asked to screen abstracts based on this uploaded PDF file outlining inclusion and exclusion criteria. Please summarize the criteria in your own words. ([p. 2](zotero://open-pdf/library/items/UIK6KNRR?page=2&annotation=HK5QUKTX))
 
 
