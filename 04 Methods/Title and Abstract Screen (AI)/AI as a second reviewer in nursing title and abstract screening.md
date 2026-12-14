@@ -1,4 +1,5 @@
 ### Call to Action
+
 “We recommend further nursing research to investigate the efficacy of ChatGPT and other LLMs in abstract screening, particularly in relation to complex and diverse nursing practice issues and when using larger datasets.” ([Mudd et al., 2026, p. 4018](zotero://select/library/items/FNXVTY54)) ([pdf](zotero://open-pdf/library/items/NYLGL8D4?page=10&annotation=ZVGNLGR6))
 
 “The risk is that nurses' pivotal position is underutilised in technological developments (Philips 2024) and without engaging with new technology nurses risk their professional development (Taskiran 2023) and ability to keep pace with an advancing evidence base.” ([Mudd et al., 2026, p. 4018](zotero://select/library/items/FNXVTY54)) ([pdf](zotero://open-pdf/library/items/NYLGL8D4?page=10&annotation=VDY93I54))
@@ -14,7 +15,7 @@ In @Laignelot2026LargeLanguageModels, LLMs were found to have high positive (0.9
 
 “Using a 50-rating threshold with a majority voting method may be a reasonable option to assess LLMs’ performance in a prospective setting.” ([Sciurti et al., 2026, p. 343](zotero://select/library/items/NSKNT3ML)) ([pdf](zotero://open-pdf/library/items/KPLZARLR?page=12&annotation=EZSL5LPH))
 
-
+“This workflow has three parts. The first part is the scientific task contract which are the substantive rules that define the task, such as eligibility criteria, an extraction schema, a coding manual, a risk-of-bias rubric, reference labels, or a review policy. The second part is the machinereadable interface: the input fields, output fields, label set, parsing rules, and validity constraints that define what the program must receive and return during a calibration run. These first two parts remain fixed. The third part is the mutable prompt harness. This is the instructional wrapper around the fixed task contract and interface. It may include task framing, domain context, decision guidance, near-miss explanations, uncertainty handling, examples of acceptable checks, and trace-format guidance.” ([Susnjak, 2026, p. 3](zotero://select/library/items/2JY2ZLU7)) ([pdf](zotero://open-pdf/library/items/29D8UF9Y?page=3&annotation=HT5QSLI2))
 
 
 
