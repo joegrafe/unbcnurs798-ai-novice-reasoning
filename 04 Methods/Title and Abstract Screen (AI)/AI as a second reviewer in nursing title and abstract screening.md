@@ -30,7 +30,7 @@ In @Laignelot2026LargeLanguageModels, LLMs were found to have high positive (0.9
 2. Chats not APIs
 3. Batches of 25-50
 4. Few shot blinding prompting on inclusion/exclusion criteria
-5. Comprehension checks
+5. Comprehension checks?
 
 
 
