@@ -10,5 +10,4 @@
 |  | 4.3. Are the measurements appropriate? |  |  |  |  |
 |  | 4.4. Is the risk of nonresponse bias low? |  |  |  |  |
 |  | 4.5. Is the statistical analysis appropriate to answer the research question? |  |  |  |  |
-
-*Source:* [@Hong2018MixedMethodsAppraisala]
+*Note.* Adapted from *Mixed Methods Appraisal Tool (MMAT), Version 2018* (p. 2), by Hong et al., 2018. Copyright 2018 by Canadian Intellectual Property Office.

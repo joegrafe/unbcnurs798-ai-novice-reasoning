@@ -30,5 +30,4 @@
 |                                                  | 5.3. Are the outputs of the integration of qualitative and quantitative components adequately interpreted?                         |     |     |            |          |
 |                                                  | 5.4. Are divergences and inconsistencies between quantitative and qualitative results adequately addressed?                        |     |     |            |          |
 |                                                  | 5.5. Do the different components of the study adhere to the quality criteria of each tradition of the methods involved?            |     |     |            |          |
-
-*Source:* [@Hong2018MixedMethodsAppraisala]
+*Note.* Adapted from *Mixed Methods Appraisal Tool (MMAT), Version 2018* (p. 2), by Hong et al., 2018. Copyright 2018 by Canadian Intellectual Property Office.

@@ -7,7 +7,7 @@ topic: "MMAT critical appraisal template table"
 model: '{"baseModelId":"default","effort":"medium"}'
 tags:
   - copilot-conversation
-usage: '{"usedTokens":102605,"contextWindow":1000000,"inputTokens":2,"outputTokens":147,"cacheReadTokens":102004,"cacheWriteTokens":452,"updatedAt":1797718174954}'
+usage: '{"usedTokens":110299,"contextWindow":1000000,"inputTokens":2,"outputTokens":3,"cacheReadTokens":106833,"cacheWriteTokens":3461,"updatedAt":1797718353560}'
 ---
 
 **user**: Make this table in this note for me to use as a template to import in future critical appraisals
@@ -61,3 +61,21 @@ The numbers in the file names keep them in MMAT order when you pick one from the
 This uses the Pandoc citekey format, so it becomes a full APA citation when you export. In Obsidian it shows as plain text unless you have a citation plugin. I left a blank line between the table and the citation so Markdown doesn't treat it as another table row.
 <!-- copilot-message {"tools":["Grep (read)","Edit (edit): Templates/Critical Appraisal/MMAT.md","Edit (edit): Templates/Critical Appraisal/MMAT - 1 Qualitative.md","Edit (edit): Templates/Critical Appraisal/MMAT - 2 Quantitative RCT.md","Edit (edit): Templates/Critical Appraisal/MMAT - 3 Quantitative non-randomized.md","Edit (edit): Templates/Critical Appraisal/MMAT - 4 Quantitative descriptive.md","Edit (edit): Templates/Critical Appraisal/MMAT - 5 Mixed methods.md","Read (read): Templates/Critical Appraisal/MMAT.md"]} -->
 [Timestamp: 2026/12/19 14:09:13]
+
+**user**: change to this format "Note. Adapted from "Sleep Patterns in College Students," by J. K. Lee and M. Patel, 2023, Journal of Health Studies, 14(2), p. 88" for page 2
+[Timestamp: 2026/12/19 14:11:54]
+
+**ai**: The citation under the table in all six templates now reads:
+
+> *Note.* Adapted from *Mixed Methods Appraisal Tool (MMAT), Version 2018* (p. 2), by Q. N. Hong, P. Pluye, S. Fàbregues, G. Bartlett, F. Boardman, M. Cargo, P. Dagenais, M.-P. Gagnon, F. Griffiths, B. Nicolau, A. O'Cathain, M.-C. Rousseau, and I. Vedel, 2018, Canadian Intellectual Property Office, Industry Canada.
+
+I took the details from the `Hong2018MixedMethodsAppraisala` entry in your Zotero export.
+
+It differs from your example in two ways, because your example is a journal article and this source is a standalone document (a copyright registration):
+
+- **Title in italics, not quotation marks.** APA puts article titles in quotes and standalone works in italics.
+- **Page number after the title.** For standalone works APA puts "(p. 2)" there. For journal articles it goes after the volume and issue. The publisher takes the journal's place.
+
+**Reference list:** the citekey is gone, so Pandoc will no longer add the MMAT to your references from these templates. Wherever you use the tool you'll need to cite `[@Hong2018MixedMethodsAppraisala]` in your own text so it still makes the reference list.
+<!-- copilot-message {"tools":["Grep (read)","Grep (read): Pandoc/NURS798 - NP Project.json","Bash (execute)","Edit (edit): Templates/Critical Appraisal/MMAT.md","Edit (edit): Templates/Critical Appraisal/MMAT - 1 Qualitative.md","Edit (edit): Templates/Critical Appraisal/MMAT - 2 Quantitative RCT.md","Edit (edit): Templates/Critical Appraisal/MMAT - 3 Quantitative non-randomized.md","Edit (edit): Templates/Critical Appraisal/MMAT - 4 Quantitative descriptive.md","Edit (edit): Templates/Critical Appraisal/MMAT - 5 Mixed methods.md"]} -->
+[Timestamp: 2026/12/19 14:11:54]

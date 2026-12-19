@@ -10,5 +10,4 @@
 |  | 3.3. Are there complete outcome data? |  |  |  |  |
 |  | 3.4. Are the confounders accounted for in the design and analysis? |  |  |  |  |
 |  | 3.5. During the study period, is the intervention administered (or exposure occurred) as intended? |  |  |  |  |
-
-*Source:* [@Hong2018MixedMethodsAppraisala]
+*Note.* Adapted from *Mixed Methods Appraisal Tool (MMAT), Version 2018* (p. 2), by Hong et al., 2018. Copyright 2018 by Canadian Intellectual Property Office.

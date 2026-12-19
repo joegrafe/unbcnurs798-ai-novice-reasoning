@@ -10,5 +10,4 @@
 |                                         | 1.3. Are the findings adequately derived from the data?                                                                            |     |     |            |          |
 |                                         | 1.4. Is the interpretation of results sufficiently substantiated by data?                                                          |     |     |            |          |
 |                                         | 1.5. Is there coherence between qualitative data sources, collection, analysis and interpretation?                                 |     |     |            |          |
-
-*Source:* [@Hong2018MixedMethodsAppraisala]
+*Note.* Adapted from *Mixed Methods Appraisal Tool (MMAT), Version 2018* (p. 2), by Hong et al., 2018. Copyright 2018 by Canadian Intellectual Property Office.

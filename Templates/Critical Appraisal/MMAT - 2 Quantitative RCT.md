@@ -10,5 +10,4 @@
 |  | 2.3. Are there complete outcome data? |  |  |  |  |
 |  | 2.4. Are outcome assessors blinded to the intervention provided? |  |  |  |  |
 |  | 2.5. Did the participants adhere to the assigned intervention? |  |  |  |  |
-
-*Source:* [@Hong2018MixedMethodsAppraisala]
+*Note.* Adapted from *Mixed Methods Appraisal Tool (MMAT), Version 2018* (p. 2), by Hong et al., 2018. Copyright 2018 by Canadian Intellectual Property Office.

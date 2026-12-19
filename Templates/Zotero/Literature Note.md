@@ -28,6 +28,20 @@ library: "{{libraryCatalog}}"
 
 %% Everything between "begin notes" and "end notes" is yours and survives a re-import from Zotero. %%
 {% persist "notes" %}{% if isFirstImport %}
+
+---
+# Critical Appraisal
+## Design and Appraisal Tool
+
+- Design: 
+- Tool: [JBI](https://jbi.global/critical-appraisal-tools) / [MMAT](http://mixedmethodsappraisaltoolpublic.pbworks.com/) / other: 
+
+
+
+**Overall Quality (Low / Medium / High)**
+
+---
+
 ## Research Question/Hypothesis/Argument/PICO
 
 
@@ -45,43 +59,6 @@ library: "{{libraryCatalog}}"
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
 |     |     |     |     |     |
-
----
-# Critical Appraisal
-## Design and Appraisal Tool
-
-- Design: 
-- Tool: [JBI](https://jbi.global/critical-appraisal-tools) / [MMAT](http://mixedmethodsappraisaltoolpublic.pbworks.com/) / other: 
-
-## Methods
-
-- 
-
-## Strengths
-
-- 
-
-## Limitations
-
-- 
-
-## Appraisal
-
-| Question | Response | Comment |
-| -------- | -------- | ------- |
-| 1        |          |         |
-| 2        |          |         |
-| 3        |          |         |
-| 4        |          |         |
-| 5        |          |         |
-| 6        |          |         |
-| 7        |          |         |
-| 8        |          |         |
-| 9        |          |         |
-| 10       |          |         |
-| 11       |          |         |
-
-**Overall Quality:** Low / Medium / High
 
 ---
 # Related Notes
