@@ -49,7 +49,7 @@ Clinical documentation is a cornerstone of physician training, not only as a rec
 *Note.* Adapted from *Mixed Methods Appraisal Tool (MMAT), Version 2018* (p. 2), by Hong et al., 2018. Copyright 2018 by Canadian Intellectual Property Office.
 
 **Overall Quality (Low / Medium / High):** Low
-****
+**Comment:** Expert opinion of observers, informal interviews, retrospective. Potentially useful to identify themes from a faculty perspective on a comparable level of skill development to entry-to-practice NPs.
 
 ---
 
