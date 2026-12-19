@@ -34,23 +34,9 @@ Clinical documentation is a cornerstone of physician training, not only as a rec
 
 Erratum in (EIN)
 
-Erratum in (EIN)
-
-Erratum in (EIN)
-
 Times Cited in Web of Science Core Collection:  8  
 Total Times Cited:  8  
 Cited Reference Count:  28
-
-Times Cited in Web of Science Core Collection:  8  
-Total Times Cited:  8  
-Cited Reference Count:  28
-
-Times Cited in Web of Science Core Collection:  8  
-Total Times Cited:  8  
-Cited Reference Count:  28
-
-
 
 
 ## Annotations

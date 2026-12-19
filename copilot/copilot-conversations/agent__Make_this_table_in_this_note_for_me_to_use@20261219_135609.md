@@ -7,7 +7,7 @@ topic: "MMAT critical appraisal template table"
 model: '{"baseModelId":"default","effort":"medium"}'
 tags:
   - copilot-conversation
-usage: '{"usedTokens":98420,"contextWindow":1000000,"inputTokens":2,"outputTokens":276,"cacheReadTokens":94890,"cacheWriteTokens":3252,"updatedAt":1797717489123}'
+usage: '{"usedTokens":102605,"contextWindow":1000000,"inputTokens":2,"outputTokens":147,"cacheReadTokens":102004,"cacheWriteTokens":452,"updatedAt":1797718174954}'
 ---
 
 **user**: Make this table in this note for me to use as a template to import in future critical appraisals
@@ -48,3 +48,16 @@ Each one has the S1–S2 screening questions, the italic caution row, and the 5 
 The numbers in the file names keep them in MMAT order when you pick one from the insert-template list. If the README lists the Templates folder, it will need updating to show the new files. Just ask if you want that done.
 <!-- copilot-message {"tools":["Write (edit): Templates/Critical Appraisal/MMAT - 1 Qualitative.md","Write (edit): Templates/Critical Appraisal/MMAT - 2 Quantitative RCT.md","Write (edit): Templates/Critical Appraisal/MMAT - 3 Quantitative non-randomized.md","Write (edit): Templates/Critical Appraisal/MMAT - 4 Quantitative descriptive.md","Write (edit): Templates/Critical Appraisal/MMAT - 5 Mixed methods.md"]} -->
 [Timestamp: 2026/12/19 13:57:48]
+
+**user**: now add a citation at the bottom of each table to Hong2018MixedMethodsAppraisala
+[Timestamp: 2026/12/19 14:09:13]
+
+**ai**: I added this line under the table in all six templates: the full [[MMAT]] and the five study-design files.
+
+```
+*Source:* [@Hong2018MixedMethodsAppraisala]
+```
+
+This uses the Pandoc citekey format, so it becomes a full APA citation when you export. In Obsidian it shows as plain text unless you have a citation plugin. I left a blank line between the table and the citation so Markdown doesn't treat it as another table row.
+<!-- copilot-message {"tools":["Grep (read)","Edit (edit): Templates/Critical Appraisal/MMAT.md","Edit (edit): Templates/Critical Appraisal/MMAT - 1 Qualitative.md","Edit (edit): Templates/Critical Appraisal/MMAT - 2 Quantitative RCT.md","Edit (edit): Templates/Critical Appraisal/MMAT - 3 Quantitative non-randomized.md","Edit (edit): Templates/Critical Appraisal/MMAT - 4 Quantitative descriptive.md","Edit (edit): Templates/Critical Appraisal/MMAT - 5 Mixed methods.md","Read (read): Templates/Critical Appraisal/MMAT.md"]} -->
+[Timestamp: 2026/12/19 14:09:13]

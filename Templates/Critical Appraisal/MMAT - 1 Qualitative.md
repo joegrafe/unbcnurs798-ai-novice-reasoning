@@ -10,3 +10,5 @@
 |                                         | 1.3. Are the findings adequately derived from the data?                                                                            |     |     |            |          |
 |                                         | 1.4. Is the interpretation of results sufficiently substantiated by data?                                                          |     |     |            |          |
 |                                         | 1.5. Is there coherence between qualitative data sources, collection, analysis and interpretation?                                 |     |     |            |          |
+
+*Source:* [@Hong2018MixedMethodsAppraisala]

@@ -10,3 +10,5 @@
 |  | 3.3. Are there complete outcome data? |  |  |  |  |
 |  | 3.4. Are the confounders accounted for in the design and analysis? |  |  |  |  |
 |  | 3.5. During the study period, is the intervention administered (or exposure occurred) as intended? |  |  |  |  |
+
+*Source:* [@Hong2018MixedMethodsAppraisala]

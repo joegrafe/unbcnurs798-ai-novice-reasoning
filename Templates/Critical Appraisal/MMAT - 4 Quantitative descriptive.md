@@ -10,3 +10,5 @@
 |  | 4.3. Are the measurements appropriate? |  |  |  |  |
 |  | 4.4. Is the risk of nonresponse bias low? |  |  |  |  |
 |  | 4.5. Is the statistical analysis appropriate to answer the research question? |  |  |  |  |
+
+*Source:* [@Hong2018MixedMethodsAppraisala]
